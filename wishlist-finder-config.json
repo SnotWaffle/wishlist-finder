@@ -1,0 +1,20 @@
+{
+  "subreddits": [
+    "gamedev",
+    "IndieGaming",
+    "IndieDev",
+    "indiegames",
+    "playmygame",
+    "devblogs",
+    "incremental_games",
+    "PlayThatGame",
+    "steam",
+    "Games",
+    "shortgames"
+  ],
+  "search_term": "steampowered.com",
+  "result_limit": 100,
+  "delay_seconds": 1,
+  "output_csv": "wishlist_results.csv",
+  "sample_comment_chars": 200
+}
